@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iago Seth | Edição de podcast e cortes para redes</title>
+<meta name="description" content="Você grava o podcast e recebe o episódio editado para o YouTube e os cortes verticais com legenda. Veja um episódio editado e três cortes, ouça o antes e depois do som, prazo e preço.">
+<meta name="theme-color" content="#101A33">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Iago Seth | Edição de podcast e cortes para redes">
+<meta property="og:description" content="Você grava. Eu devolvo o episódio editado e os cortes prontos para postar. R$ 350 por episódio, R$ 60 por corte.">
+<meta property="og:url" content="https://iagoseth.github.io/vitrine/">
+<meta property="og:image" content="https://iagoseth.github.io/vitrine/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="media/Inter.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Inter";font-weight:100 900;font-display:swap;src:url(media/Inter.woff2) format("woff2")}
+:root{
+ --marinho:#101A33;--marinho-2:#18244A;--marinho-3:#2B3A63;--noite:#0B1226;
+ --papel:#F3F4F7;--branco:#fff;--linha:#DCE0EA;--linha-forte:#C3C9D8;
+ --tinta:#101A33;--texto:#3F4963;--suave:#5D6782;
+ --ouro:#FFCF3F;--ouro-escuro:#7A5900;--verde:#12754D;--verde-claro:#DDF2E7;--verde-luz:#7FDDB0;
+ --no-escuro:#C6CEE2;
+ --sans:"Inter",system-ui,"Segoe UI",Roboto,sans-serif;
+ --mono:ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,"Roboto Mono",monospace;
+ --larg:1140px;--r:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;font-feature-settings:"cv11","ss03"}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3{margin:0;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px;border-radius:6px}
+.claro :focus-visible{outline-color:var(--marinho)}
+.cx{max-width:var(--larg);margin:0 auto;padding:0 24px}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pular{position:absolute;left:12px;top:-60px;background:var(--ouro);color:var(--marinho);padding:10px 14px;border-radius:8px;font-weight:650;z-index:30}
+.pular:focus{top:12px}
+.tc{font-family:var(--mono);font-size:12.5px;letter-spacing:.02em;font-feature-settings:normal}
+.olho{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--ouro-escuro);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.olho::before{content:"";width:22px;height:2px;background:currentColor}
+
+/* botoes */
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:12px;font-weight:650;font-size:16px;text-align:center;text-decoration:none;border:1.5px solid transparent;transition:background-color .15s,border-color .15s,transform .15s}
+.bt:active{transform:translateY(1px)}
+.bt svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}
+.bt:hover svg{transform:translateX(3px)}
+.bt-ouro{background:var(--ouro);color:var(--marinho);box-shadow:0 8px 24px -10px rgba(255,207,63,.55)}
+.bt-ouro:hover{background:#FFDB6B}
+.bt-linha{border-color:var(--marinho-3);color:#fff}
+.bt-linha:hover{border-color:var(--no-escuro)}
+.bt-marinho{background:var(--marinho);color:#fff}
+.bt-marinho:hover{background:var(--marinho-2)}
+
+/* topo fixo */
+.topo{position:sticky;top:0;z-index:20;background:rgba(16,26,51,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid transparent;transition:border-color .2s}
+.topo.rolou{border-bottom-color:var(--marinho-3)}
+.topo .cx{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.marca{font-weight:720;font-size:17px;letter-spacing:-.01em;text-decoration:none;display:flex;align-items:center;gap:12px;line-height:1.2}
+.marca img{width:34px;height:34px;border-radius:9px;border:1px solid var(--marinho-3)}
+.marca small{display:block;font-weight:450;font-size:13px;color:var(--no-escuro);letter-spacing:0}
+.topo nav{display:flex;gap:28px;align-items:center;font-size:15px}
+.topo nav a{color:var(--no-escuro);text-decoration:none;font-weight:500;padding:12px 0}
+.topo nav a:hover{color:#fff}
+.topo nav a.bt{color:var(--marinho);min-height:44px;padding:0 18px;font-size:15px;box-shadow:none}
+
+/* hero */
+.capa{background:radial-gradient(900px 480px at 82% 8%,rgba(255,207,63,.10),transparent 60%),linear-gradient(180deg,var(--marinho),var(--noite));color:#fff;margin-top:-69px;padding-top:69px;overflow:hidden}
+.hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:48px;align-items:center;padding:52px 0 76px}
+h1{font-size:clamp(33px,4vw,50px);line-height:1.06;letter-spacing:-.04em;font-weight:760;text-wrap:pretty}
+h1 .fr{display:block}
+h1 .fr+.fr{margin-top:.2em}
+.fala .fr span{opacity:.34;animation:fala .5s ease-out forwards;animation-delay:calc(var(--i)*.19s + .3s)}
+.fala .fr span.fica{animation-name:fica}
+@keyframes fala{45%{opacity:1;color:var(--ouro)}to{opacity:1}}
+@keyframes fica{to{opacity:1;color:var(--ouro)}}
+.hero .sub{font-size:clamp(17px,1.5vw,19px);color:var(--no-escuro);margin-top:22px;max-width:46ch}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.fatos{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,auto));justify-content:start}
+.fatos li{font-size:13.5px;color:var(--no-escuro);line-height:1.35;padding:2px 22px;border-left:1px solid var(--marinho-3)}
+.fatos li:first-child{padding-left:0;border-left:0}
+.fatos b{display:block;white-space:nowrap;color:#fff;font-size:22px;font-weight:720;letter-spacing:-.02em;font-feature-settings:"tnum"}
+
+/* amostras */
+.amostras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+.amostra{margin:0;min-width:0}
+.amostra:nth-child(2){margin-top:34px}
+.fone{position:relative;aspect-ratio:9/16;border-radius:24px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--marinho-3),0 0 0 6px rgba(255,255,255,.04),0 30px 60px -24px rgba(0,0,0,.8)}
+.fone video{width:100%;height:100%;object-fit:cover}
+.fone .tema,.fone .dur{position:absolute;top:12px;z-index:2;background:rgba(11,18,38,.78);color:#fff;border-radius:999px;padding:4px 10px;line-height:1.3;pointer-events:none}
+.fone .tema{left:12px;font-size:12.5px;font-weight:620}
+.fone .dur{right:12px}
+.tocar{position:absolute;inset:0;z-index:1;border:0;padding:0;background:linear-gradient(180deg,rgba(11,18,38,0) 55%,rgba(11,18,38,.5));display:grid;place-items:center}
+.tocar i{width:60px;height:60px;border-radius:50%;background:var(--ouro);display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.7);transition:transform .18s}
+.tocar:hover i{transform:scale(1.08)}
+.tocar svg{width:22px;height:22px;fill:var(--marinho);margin-left:3px}
+.tocar:focus-visible{outline-offset:-6px;border-radius:24px}
+.fone.tocando .tocar,.fone.tocando .tema,.fone.tocando .dur{display:none}
+.amostra figcaption{margin-top:12px;font-size:13px;line-height:1.45;color:var(--no-escuro)}
+.amostra figcaption a{text-underline-offset:2px;text-decoration-color:var(--marinho-3)}
+.amostra figcaption a:hover{text-decoration-color:currentColor}
+.nota-amostra{font-size:13px;color:var(--no-escuro);margin-top:18px;max-width:64ch}
+
+/* episodio inteiro */
+.ep{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:24px;align-items:start}
+.ep figure{margin:0;min-width:0}
+.ep .tela{aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000}
+.ep .tela.pe{aspect-ratio:9/16}
+.ep video{width:100%;height:100%;display:block}
+.ads{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:start}
+.ads figure{margin:0;min-width:0}
+.ads figcaption,.ads-nota{font-size:13px;line-height:1.45;color:var(--suave)}
+.ads figcaption{margin-top:10px}
+.ads-nota{margin-top:24px;max-width:70ch}
+@media (max-width:760px){.ads{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+.ep figcaption{margin-top:10px;font-size:13px;line-height:1.45;color:var(--suave)}
+@media (max-width:760px){.ep{grid-template-columns:minmax(0,1fr)}.ep figure:last-child{width:70%;margin:0 auto}}
+
+/* faixa de confianca */
+.confia{background:var(--branco);border-bottom:1px solid var(--linha)}
+.confia ul{list-style:none;margin:0;padding:26px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.confia li{display:grid;grid-template-columns:36px 1fr;gap:12px;font-size:14px;color:var(--texto);line-height:1.4;align-items:start}
+.confia b{display:block;color:var(--tinta);font-size:15px;font-weight:650}
+.confia svg{width:36px;height:36px;padding:8px;border-radius:10px;background:var(--papel);fill:none;stroke:var(--marinho);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* secoes */
+.sec{padding:96px 0}
+.sec.branca{background:var(--branco)}
+.cab{max-width:60ch;margin-bottom:40px}
+h2{font-size:clamp(27px,3.3vw,40px);line-height:1.1;letter-spacing:-.035em;font-weight:740}
+.cab p{font-size:18px;color:var(--texto);margin-top:14px}
+
+/* linha do tempo */
+.tl{margin:0 0 44px;padding:26px 28px 24px;background:var(--marinho);color:#fff;border-radius:var(--r)}
+.tl-topo{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-bottom:20px}
+.tl-topo .t{font-weight:680;font-size:17px;letter-spacing:-.01em}
+.tl-topo .t small{display:block;font-weight:450;font-size:13.5px;color:var(--no-escuro);letter-spacing:0}
+.troca{display:none;background:var(--noite);border:1px solid var(--marinho-3);border-radius:12px;padding:4px;gap:4px}
+.js .troca{display:inline-flex}
+.troca button{border:0;background:none;color:var(--no-escuro);border-radius:9px;min-height:44px;padding:0 16px;font-weight:600;font-size:14.5px;transition:background-color .15s,color .15s}
+.troca button[aria-pressed=true]{background:var(--ouro);color:var(--marinho)}
+.regua{display:flex;justify-content:space-between;color:var(--no-escuro);margin-bottom:8px}
+.trilho{position:relative;border-radius:10px;outline:1.5px dashed var(--marinho-3);outline-offset:3px}
+.faixa{display:flex;height:52px;gap:2px}
+.faixa i{flex:0 0 calc(var(--w)*1% - 2px);min-width:0;border-radius:4px;transition:flex-basis .7s cubic-bezier(.6,0,.2,1),opacity .4s}
+.faixa .f{background:#4A5C91}
+.faixa .x{background:repeating-linear-gradient(135deg,#8E98B5 0 4px,#56618A 4px 8px)}
+.faixa .c{background:var(--ouro)}
+.tl[data-modo=editada] .faixa .x{flex-basis:0;opacity:0;margin-left:-2px}
+.saida{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px;list-style:none;padding:0}
+.saida li{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:center;border:1px solid var(--marinho-3);background:var(--marinho-2);border-radius:12px;padding:10px 14px;font-size:14px;line-height:1.35;color:var(--no-escuro);transition:opacity .5s,transform .5s}
+.saida li:nth-child(2){transition-delay:.12s}.saida li:nth-child(3){transition-delay:.24s}
+.saida li i{width:30px;aspect-ratio:9/16;border-radius:5px;background:var(--ouro)}
+.saida b{display:block;color:#fff;font-weight:650}
+.tl[data-modo=bruta] .saida li{opacity:.28;transform:translateY(6px)}
+.tl figcaption{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:20px;padding-top:16px;border-top:1px solid var(--marinho-3);font-size:14px;color:var(--no-escuro)}
+.tl figcaption span{display:inline-flex;align-items:center;gap:8px}
+.tl figcaption i{width:16px;height:16px;border-radius:4px;flex:none}
+.tl figcaption .obs{flex-basis:100%;font-size:13px}
+
+/* servicos */
+.servicos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.serv{border:1px solid var(--linha);border-radius:var(--r);padding:32px;display:flex;flex-direction:column;background:var(--branco);box-shadow:0 1px 2px rgba(16,26,51,.04),0 16px 40px -28px rgba(16,26,51,.25)}
+.serv .rot{align-self:flex-start;background:var(--papel);border-radius:999px;padding:5px 12px;color:var(--texto);margin-bottom:16px}
+.serv h3{font-size:23px;letter-spacing:-.025em;line-height:1.2;font-weight:720}
+.serv .para{color:var(--texto);margin-top:6px}
+.preco{margin:24px 0 4px;font-size:46px;font-weight:760;letter-spacing:-.04em;line-height:1;font-feature-settings:"tnum"}
+.preco small{font-size:16px;font-weight:500;color:var(--texto);letter-spacing:0;margin-left:8px}
+.pacote{color:var(--texto);font-size:15px}
+.inclui{list-style:none;margin:24px 0 0;padding:24px 0 0;border-top:1px solid var(--linha);display:grid;gap:11px;font-size:16px}
+.inclui li{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start}
+.inclui svg{width:20px;height:20px;margin-top:3px;fill:none;stroke:var(--verde);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.dados{margin:24px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--linha);border:1px solid var(--linha);border-radius:12px;overflow:hidden;font-size:15px}
+.dados div{background:#FAFBFC;padding:12px 14px}
+.dados dt{color:var(--suave);font-size:13px}
+.dados dd{margin:2px 0 0;color:var(--tinta);font-weight:600;line-height:1.35}
+.serv .bt{margin-top:28px}
+.empurra{flex:1}
+.franco{margin-top:28px;padding:20px 24px;border-left:4px solid var(--ouro);background:var(--papel);border-radius:0 12px 12px 0;color:var(--texto);max-width:84ch}
+.franco b{color:var(--tinta)}
+
+/* som: antes e depois */
+.ab{background:var(--marinho);color:#fff;border-radius:var(--r);padding:28px;display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:28px 36px;align-items:stretch}
+.ab-nativo{display:grid;gap:14px;font-size:14px;color:var(--no-escuro)}
+.ab-nativo audio{width:100%;margin-top:6px}
+.js .ab-nativo{display:none}
+.ab-palco{display:none;flex-direction:column;gap:20px;min-width:0}
+.js .ab-palco{display:flex}
+.ab-ctrl{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.ab-play{width:56px;height:56px;border-radius:50%;border:0;background:var(--ouro);display:grid;place-items:center;flex:none}
+.ab-play svg{width:22px;height:22px;fill:var(--marinho)}
+.ab-play .pausa,.ab-play.tocando .toca{display:none}
+.ab-play.tocando .pausa{display:block}
+.ab-tempo{margin-left:auto;color:var(--no-escuro)}
+.onda{display:flex;align-items:center;gap:2px;height:150px;cursor:pointer;padding:0 2px;border-radius:10px;background:linear-gradient(var(--marinho-3),var(--marinho-3)) center/100% 1px no-repeat}
+.onda i{flex:1 1 0;min-width:1px;height:calc(var(--h)*1%);min-height:3px;border-radius:2px;background:#5C6EA6;transition:height .45s cubic-bezier(.3,0,.2,1),background-color .1s}
+.onda i.ja{background:var(--ouro)}
+.ab-dica{font-size:13px;color:var(--no-escuro)}
+.ab-dica a{text-underline-offset:2px}
+.ab-leitura{border-left:1px solid var(--marinho-3);padding-left:32px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.ab-leitura .rot{color:var(--no-escuro);font-size:14px}
+.ab-num{font-size:56px;font-weight:760;letter-spacing:-.04em;line-height:1;font-feature-settings:"tnum"}
+.ab-num small{font-family:var(--mono);font-size:13px;font-weight:500;letter-spacing:.04em;color:var(--no-escuro);margin-left:8px}
+.ab-estado{display:inline-flex;align-self:flex-start;align-items:center;gap:6px;font-size:14px;font-weight:650;border-radius:20px;padding:4px 12px;margin-top:8px;background:rgba(255,255,255,.1);color:#fff}
+.ab[data-lado=depois] .ab-estado{background:rgba(127,221,176,.16);color:var(--verde-luz)}
+.ab-frase{color:var(--no-escuro);font-size:15px;margin-top:8px}
+.medidas{margin-top:44px}
+.medidas h3{font-size:19px;font-weight:680;letter-spacing:-.015em;margin-bottom:16px}
+.conf{width:100%;border-collapse:separate;border-spacing:0;background:var(--branco);border:1px solid var(--linha);border-radius:var(--r);overflow:hidden}
+.conf caption{text-align:left;font-size:14px;color:var(--suave);caption-side:bottom;padding-top:12px}
+.conf th,.conf td{text-align:left;padding:16px 20px;border-bottom:1px solid var(--linha);vertical-align:middle;font-size:16px}
+.conf thead th{font-size:13.5px;font-weight:600;color:var(--suave);padding-top:13px;padding-bottom:13px;background:#FAFBFC}
+.conf tbody tr:last-child th,.conf tbody tr:last-child td{border-bottom:0}
+.conf tbody th{font-weight:650}
+.conf tbody th small{display:block;font-weight:450;color:var(--suave);font-size:14px}
+.conf .n{font-feature-settings:"tnum";font-weight:600}
+.vol{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.med{position:relative;width:132px;height:10px;border-radius:5px;background:#E3E6EE;flex:none}
+.med::before{content:"";position:absolute;left:40%;width:20%;top:0;bottom:0;background:#8FD3B0;border-radius:2px}
+.med i{position:absolute;top:50%;left:var(--p);width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--verde);border:2px solid #fff;box-shadow:0 0 0 1px var(--verde)}
+.selo{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:650;color:var(--verde);background:var(--verde-claro);border-radius:20px;padding:3px 10px 3px 8px;white-space:nowrap}
+.selo svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+
+/* passos */
+.passos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;counter-reset:p}
+.passos li{counter-increment:p;position:relative;padding-top:34px}
+.passos li::before{content:"";position:absolute;top:6px;left:0;right:-32px;height:2px;background:var(--linha-forte)}
+.passos li:last-child::before{right:0;background:linear-gradient(90deg,var(--linha-forte),transparent)}
+.passos li::after{content:"";position:absolute;top:0;left:0;width:14px;height:14px;border-radius:50%;background:var(--ouro);box-shadow:0 0 0 4px var(--branco),0 0 0 5px var(--linha-forte)}
+.passos .num{font-family:var(--mono);font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--ouro-escuro)}
+.passos .num::before{content:"PASSO 0" counter(p)}
+.passos h3{font-size:20px;letter-spacing:-.02em;line-height:1.25;font-weight:700;margin-top:8px}
+.passos p{color:var(--texto);margin-top:8px}
+.passos .prazo{display:inline-block;margin-top:14px;background:var(--papel);border-radius:999px;padding:4px 12px;color:var(--texto)}
+
+/* perguntas */
+.duas{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:56px;align-items:start}
+.duas .cab{margin:0;position:sticky;top:100px}
+.perg details{background:var(--branco);border:1px solid var(--linha);border-radius:14px;margin-bottom:10px;transition:border-color .15s}
+.perg details[open]{border-color:var(--linha-forte)}
+.perg summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 22px;font-weight:630;font-size:17px;min-height:56px;border-radius:14px}
+.perg summary::-webkit-details-marker{display:none}
+.perg summary::after{content:"";width:10px;height:10px;border-right:2px solid var(--tinta);border-bottom:2px solid var(--tinta);transform:rotate(45deg);flex:none;margin:0 4px 4px 0;transition:transform .15s}
+.perg details[open] summary::after{transform:rotate(-135deg);margin-bottom:-4px}
+.perg details p{color:var(--texto);padding:0 22px 20px;max-width:68ch}
+
+/* fecho */
+.fecho{background:radial-gradient(700px 360px at 12% 100%,rgba(255,207,63,.09),transparent 60%),linear-gradient(180deg,var(--marinho),var(--noite));color:#fff;padding:96px 0 88px}
+.fecho .olho{color:var(--ouro)}
+.fecho h2{max-width:19ch}
+.fecho .lead{color:var(--no-escuro);font-size:18px;margin-top:14px;max-width:54ch}
+.caminhos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:40px}
+.caminho{border:1px solid var(--marinho-3);border-radius:var(--r);padding:28px;background:rgba(24,36,74,.7)}
+.caminho h3{font-size:20px;font-weight:700;letter-spacing:-.02em}
+.caminho p{color:var(--no-escuro);margin-top:8px}
+.caminho .onde{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.caminho .onde li{border:1px solid var(--marinho-3);border-radius:999px;padding:5px 12px;color:var(--no-escuro)}
+.caminho .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.rodape{background:var(--noite);color:var(--no-escuro);font-size:14px;padding:0 0 40px}
+.rodape .cx{border-top:1px solid var(--marinho-3);padding-top:24px;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+.rodape a{text-underline-offset:2px;display:inline-block;padding:6px 0}
+
+/* barra do celular */
+.barra{display:none}
+
+@media(max-width:960px){
+ .hero{grid-template-columns:1fr;gap:44px;padding:28px 0 60px}
+ .topo nav a:not(.bt){display:none}
+ .servicos,.caminhos,.duas{grid-template-columns:1fr}
+ .duas{gap:28px}.duas .cab{position:static}
+ .confia ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .passos{grid-template-columns:1fr;gap:0}
+ .passos li{padding:0 0 30px 34px}
+ .passos li::before{top:6px;bottom:-6px;left:6px;right:auto;width:2px;height:auto}
+ .passos li:last-child::before{background:linear-gradient(180deg,var(--linha-forte),transparent)}
+ .passos li:last-child{padding-bottom:0}
+ .ab{grid-template-columns:1fr}
+ .ab-leitura{border-left:0;padding-left:0;border-top:1px solid var(--marinho-3);padding-top:22px}
+ .sec,.fecho{padding:64px 0}
+}
+@media(max-width:640px){
+ .cx{padding:0 20px}
+ .topo .cx{min-height:60px}
+ .capa{margin-top:-61px;padding-top:61px}
+ .marca small{display:none}
+ .hero{gap:30px;padding-top:22px}
+ .hero .acoes .bt{flex:1 1 100%}
+ .fatos{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:28px}
+ .fatos li{font-size:12.5px;padding:2px 0 2px 12px}
+ .fatos li:first-child{padding-left:0}
+ .fatos b{font-size:17px}
+ .amostras{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -20px;padding:4px 20px 8px;scrollbar-width:none}
+ .amostras::-webkit-scrollbar{display:none}
+ .amostra{flex:0 0 66%;scroll-snap-align:center}
+ .amostra:nth-child(2){margin-top:0}
+ .confia ul{grid-template-columns:1fr;gap:16px;padding:22px 0}
+ .tl{padding:20px 16px;margin-left:-4px;margin-right:-4px}
+ .troca{width:100%}.troca button{flex:1;padding:0 8px}
+ .ab .troca{width:auto;flex:1}
+ .ab-tempo{flex-basis:100%;text-align:right;margin-top:-4px}
+ .faixa{height:40px}
+ .saida{grid-template-columns:1fr;gap:8px}
+ .serv{padding:24px 20px}
+ .preco{font-size:38px}
+ .ab{padding:20px 16px}
+ .onda{height:110px;gap:1px}
+ .ab-num{font-size:46px}
+ .conf,.conf tbody,.conf tr,.conf th,.conf td{display:block}
+ .conf{border:0;background:none;border-radius:0}
+ .conf thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .conf tr{background:var(--branco);border:1px solid var(--linha);border-radius:14px;margin-bottom:12px}
+ .conf tbody th{border-bottom:1px solid var(--linha);padding:14px 0}
+ .conf{display:flex;flex-direction:column}
+ .conf caption{order:2;padding-top:4px}
+ .conf tr{padding:14px 18px}
+ .conf tbody th{border-bottom:0;padding:0 0 8px}
+ .conf td{display:inline-block;border:0;padding:0;margin-right:8px;font-size:15px;color:var(--texto)}
+ .conf td.n{font-weight:500}
+ .conf td.n::after{content:"·";margin-left:8px;color:var(--suave)}
+ .conf tbody tr td:last-child{display:block;margin:12px 0 0;padding-top:12px;border-top:1px solid var(--linha)}
+ .vol{flex-wrap:nowrap;gap:12px}.med{width:96px}
+ .perg summary{padding:16px 18px;font-size:16px}
+ .perg details p{padding:0 18px 18px}
+ .caminho{padding:22px 20px}
+ .caminho .acoes .bt{flex:1 1 100%}
+ .rodape{padding-bottom:104px}
+ .barra{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:25;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(11,18,38,.94);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--marinho-3);color:#fff;font-size:13px;line-height:1.3;transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
+ .barra.visivel{transform:none;visibility:visible}
+ .barra b{display:block;font-size:15px}
+ .barra .bt{min-height:46px;padding:0 18px;flex:none;box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .fala .fr span{animation:none;opacity:1}
+ .fala .fr span.fica{color:var(--ouro)}
+ *,*::before,*::after{transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#servicos">Pular para serviços e preços</a>
+
+<header class="topo" id="topo">
+ <div class="cx">
+  <a class="marca" href="#inicio" aria-label="Iago Seth, início"><img src="media/favicon.svg" alt="" width="34" height="34"><span>Iago Seth<small>Edição de podcast e cortes</small></span></a>
+  <nav aria-label="Seções da página">
+   <a href="#servicos">Serviços e preços</a>
+   <a href="#som">Antes e depois</a>
+   <a href="#como">Como funciona</a>
+   <a href="#perguntas">Perguntas</a>
+   <a class="bt bt-ouro" href="#contato">Pedir um teste</a>
+  </nav>
+ </div>
+</header>
+
+<main id="inicio">
+<div class="capa">
+ <div class="cx">
+  <section class="hero" id="hero" aria-labelledby="titulo">
+   <div>
+    <h1 id="titulo" class="fala" aria-label="Você grava o podcast. Eu devolvo editado e com os cortes prontos para postar.">
+     <span class="fr" aria-hidden="true"><span style="--i:0">Você</span> <span style="--i:1">grava</span> <span style="--i:2">o</span> <span style="--i:3">podcast.</span></span>
+     <span class="fr" aria-hidden="true"><span style="--i:5">Eu</span> <span style="--i:6">devolvo</span> <span class="fica" style="--i:7">editado</span> <span style="--i:8">e</span> <span style="--i:9">com</span> <span style="--i:10">os</span> <span class="fica" style="--i:11">cortes</span> <span style="--i:12">prontos</span> <span style="--i:13">para</span> <span style="--i:14">postar.</span></span>
+    </h1>
+    <p class="sub">Edito o episódio inteiro para o YouTube e separo os melhores trechos em vídeos verticais com legenda, para Reels, Shorts e TikTok.</p>
+    <div class="acoes">
+     <a class="bt bt-ouro" href="#contato">Pedir um teste<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+     <a class="bt bt-linha" href="#servicos">Ver o que está incluído</a>
+    </div>
+    <ul class="fatos" aria-label="Resumo">
+     <li><b>R$ 350</b>por episódio editado</li>
+     <li><b>3 dias úteis</b>de prazo por episódio</li>
+     <li><b>1 ajuste</b>incluído por entrega</li>
+    </ul>
+   </div>
+
+   <div>
+    <h2 class="so-leitor">Amostras de cortes</h2>
+    <div class="amostras" id="amostras">
+     <figure class="amostra">
+      <div class="fone"><span class="tema">Imobiliário</span><span class="dur tc">0:13</span><video controls preload="none" playsinline poster="media/corte_poster.jpg" aria-label="Amostra de corte vertical com legenda, tema imobiliário, 13 segundos"><source src="media/corte_demo.mp4" type="video/mp4"></video></div>
+      <figcaption>Trecho de <a href="https://www.youtube.com/watch?v=FluX6L4axF4" rel="noopener">Qual é a Chave? com Cézar Haik</a>, licença CC BY.</figcaption>
+     </figure>
+     <figure class="amostra">
+      <div class="fone"><span class="tema">Nutrição</span><span class="dur tc">0:30</span><video controls preload="none" playsinline poster="media/amostra_2_poster.jpg" aria-label="Amostra de corte vertical com legenda, tema nutrição, 30 segundos"><source src="media/amostra_2.mp4" type="video/mp4"></video></div>
+      <figcaption>Trecho de <a href="https://www.youtube.com/watch?v=_9nGp7wsrBQ" rel="noopener">Turbo Cast, episódio 9</a>, licença CC BY.</figcaption>
+     </figure>
+     <figure class="amostra">
+      <div class="fone"><span class="tema">Finanças</span><span class="dur tc">0:27</span><video controls preload="none" playsinline poster="media/amostra_3_poster.jpg" aria-label="Amostra de corte vertical com legenda, tema finanças, 27 segundos"><source src="media/amostra_3.mp4" type="video/mp4"></video></div>
+      <figcaption>Trecho de <a href="https://www.youtube.com/watch?v=FNLLaNgFm5c" rel="noopener">Genial Investimentos, Que Fundo é Esse?</a>, licença CC BY.</figcaption>
+     </figure>
+    </div>
+    <p class="nota-amostra">Toque em um vídeo para assistir com som. São amostras que editei a partir de podcasts com licença livre, não trabalhos feitos para esses canais, e os autores não têm ligação comigo. O trecho de finanças é de 2021 e não é recomendação de investimento.</p>
+   </div>
+  </section>
+ </div>
+</div>
+
+<div class="claro">
+<section class="confia" aria-label="Como eu trabalho">
+ <div class="cx">
+  <ul>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span><b>Começa por um teste</b>Você vê pronto antes de decidir o resto.</span></li>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM10 12h5M10 16h5"/></svg><span><b>Preço e prazo por escrito</b>Combinados antes de eu começar.</span></li>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg><span><b>Pagamento pela plataforma</b>Com a proteção de onde você me achou.</span></li>
+   <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg><span><b>Seus arquivos são seus</b>Não publico nada sem você autorizar.</span></li>
+  </ul>
+ </div>
+</section>
+
+<section class="sec branca" id="servicos" aria-labelledby="h-serv">
+ <div class="cx">
+  <div class="cab">
+   <p class="olho">Serviços e preços</p>
+   <h2 id="h-serv">De uma gravação saem duas entregas</h2>
+   <p>Você pode pedir só o episódio, só os cortes ou os dois. O preço e o que está incluído ficam combinados por escrito antes de eu começar.</p>
+  </div>
+
+  <figure class="tl" id="tl" data-modo="editada" aria-label="Desenho de uma gravação de uma hora: os erros e silêncios saem, o restante vira o episódio e três trechos também viram cortes">
+   <div class="tl-topo">
+    <span class="t">Sua gravação, do começo ao fim<small>Desenho de exemplo com uma gravação de 1 hora</small></span>
+    <div class="troca" role="group" aria-label="Ver a gravação">
+     <button type="button" data-m="bruta" aria-pressed="false">Como chega</button>
+     <button type="button" data-m="editada" aria-pressed="true">Como eu devolvo</button>
+    </div>
+   </div>
+   <div class="regua tc" aria-hidden="true"><span>00:00</span><span>15:00</span><span>30:00</span><span>45:00</span><span>60:00</span></div>
+   <div class="trilho" aria-hidden="true"><div class="faixa">
+    <i class="f" style="--w:9"></i><i class="x" style="--w:3"></i><i class="f" style="--w:11"></i><i class="c" style="--w:7"></i><i class="f" style="--w:13"></i><i class="x" style="--w:2"></i><i class="f" style="--w:8"></i><i class="c" style="--w:6"></i><i class="f" style="--w:12"></i><i class="x" style="--w:4"></i><i class="f" style="--w:9"></i><i class="c" style="--w:7"></i><i class="f" style="--w:9"></i>
+   </div></div>
+   <ul class="saida" aria-label="O que você recebe">
+    <li><i aria-hidden="true"></i><span><b>Corte 1</b>Em pé, com legenda</span></li>
+    <li><i aria-hidden="true"></i><span><b>Corte 2</b>Em pé, com legenda</span></li>
+    <li><i aria-hidden="true"></i><span><b>Corte 3</b>Em pé, com legenda</span></li>
+   </ul>
+   <figcaption>
+    <span><i style="background:#4A5C91"></i>Fica no episódio</span>
+    <span><i style="background:repeating-linear-gradient(135deg,#8E98B5 0 4px,#56618A 4px 8px)"></i>Erros e silêncios longos, que saem</span>
+    <span><i style="background:var(--ouro)"></i>Melhores trechos, que também viram cortes</span>
+   </figcaption>
+  </figure>
+
+  <div class="servicos">
+   <article class="serv" aria-labelledby="s1">
+    <span class="rot tc">VÍDEO DEITADO · YOUTUBE</span>
+    <h3 id="s1">Episódio completo para o YouTube</h3>
+    <p class="para">Para quem já grava e quer publicar sem passar horas editando.</p>
+    <p class="preco">R$ 350<small>por episódio</small></p>
+    <p class="pacote">Esse é o valor com 1 câmera. Com várias, R$ 750. Pacote de 4 episódios com 1 câmera: R$ 1.300 (R$ 325 cada).</p>
+    <ul class="inclui" aria-label="O que está incluído">
+     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Corte dos erros e dos silêncios longos</span></li>
+     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Som no mesmo volume do início ao fim</span></li>
+     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Sua abertura e seu encerramento no lugar certo</span></li>
+     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Troca de câmeras no episódio de R$ 750, com o arquivo de cada câmera separado</span></li>
+     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Vídeo em alta qualidade (Full HD), entregue por link</span></li>
+    </ul>
+    <dl class="dados">
+     <div><dt>Prazo</dt><dd>Até 3 dias úteis por episódio</dd></div>
+     <div><dt>Ajustes</dt><dd>1 rodada por episódio</dd></div>
+     <div><dt>Duração</dt><dd>Episódios de até 1h20</dd></div>
+     <div><dt>Fica de fora</dt><dd>Título, descrição e capa</dd></div>
+    </dl>
+    <div class="empurra"></div>
+    <a class="bt bt-marinho" href="#contato">Pedir o primeiro episódio</a>
+   </article>
+
+   <article class="serv" aria-labelledby="s2">
+    <span class="rot tc">VÍDEO EM PÉ · REDES</span>
+    <h3 id="s2">Cortes para Reels, Shorts e TikTok</h3>
+    <p class="para">Para quem tem conteúdo longo e quer aparecer nas redes toda semana.</p>
+    <p class="preco">R$ 60<small>por corte</small></p>
+    <p class="pacote">Ou 10 cortes por R$ 500 no primeiro pedido (R$ 50 cada).</p>
+    <ul class="inclui" aria-label="O que está incluído">
+     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Escolha dos trechos que fazem sentido sozinhos</span></li>
+     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Vídeo em pé, enquadrado em quem está falando</span></li>
+     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Legenda que acompanha a fala, palavra por palavra</span></li>
+     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Título na tela para segurar os primeiros segundos</span></li>
+     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Som no volume certo para as redes</span></li>
+    </ul>
+    <dl class="dados">
+     <div><dt>Prazo</dt><dd>Primeiros cortes em 48 horas</dd></div>
+     <div><dt>Ajustes</dt><dd>1 rodada por corte</dd></div>
+     <div><dt>Todo mês</dt><dd>20 cortes por R$ 1.100, em lotes semanais</dd></div>
+     <div><dt>Fica de fora</dt><dd>Postar nas suas contas</dd></div>
+    </dl>
+    <div class="empurra"></div>
+    <a class="bt bt-marinho" href="#contato">Pedir um corte de teste</a>
+   </article>
+  </div>
+
+  <p class="franco"><b>Uma coisa que prefiro dizer logo:</b> o <a href="#episodio">episódio desta página</a> e os cortes são amostras que fiz com material de licença livre, não trabalho encomendado por esses canais. Por isso o primeiro episódio funciona como teste: você só segue com os outros se aprovar.</p>
+ </div>
+</section>
+
+<section class="sec" id="episodio" aria-labelledby="h-ep">
+ <div class="cx">
+  <div class="cab"><p class="olho">Episódio inteiro</p><h2 id="h-ep">Assista a um episódio que eu editei</h2>
+   <p>São cerca de 10 minutos de conversa com abertura, encerramento, pausas longas e repetições cortadas e o som no mesmo nível durante a fala. Junto dele vai a chamada de 30 segundos em pé, tirada do mesmo material.</p></div>
+  <div class="ep">
+   <figure>
+    <div class="tela"><video controls preload="none" playsinline poster="media/episodio_poster.jpg" aria-label="Amostra de episódio editado, cerca de 10 minutos"><source src="media/episodio_demo.mp4" type="video/mp4"></video></div>
+    <figcaption>Trecho de <a href="https://www.youtube.com/watch?v=_9nGp7wsrBQ" rel="noopener">Turbo Cast, episódio 9</a>, licença CC BY. O canal já tinha publicado o episódio editado, então há menos para cortar do que numa gravação bruta.</figcaption>
+   </figure>
+   <figure>
+    <div class="tela pe"><video controls preload="none" playsinline poster="media/teaser_episodio_poster.jpg" aria-label="Chamada vertical de 30 segundos do episódio, com legenda"><source src="media/teaser_episodio.mp4" type="video/mp4"></video></div>
+    <figcaption>Chamada para Reels, Shorts e TikTok. Mesmo episódio, licença CC BY.</figcaption>
+   </figure>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="som" aria-labelledby="h-som">
+ <div class="cx">
+  <div class="cab">
+   <p class="olho">Antes e depois</p>
+   <h2 id="h-som">Ouça a diferença no som</h2>
+   <p>É o mesmo trecho da primeira amostra, antes e depois de eu acertar o volume. Aperte para tocar e troque de um para o outro sem parar o áudio.</p>
+  </div>
+
+  <div class="ab" id="ab" data-lado="depois">
+   <div class="ab-nativo">
+    <label>Antes do ajuste (volume baixo demais)<audio controls preload="none" src="media/som_antes.m4a"></audio></label>
+    <label>Depois do ajuste (no padrão das redes)<audio controls preload="none" src="media/som_depois.m4a"></audio></label>
+   </div>
+   <div class="ab-palco">
+    <div class="ab-ctrl">
+     <button type="button" class="ab-play" id="ab-play" aria-label="Tocar o trecho"><svg class="toca" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="pausa" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/></svg></button>
+     <div class="troca" role="group" aria-label="Versão do áudio">
+      <button type="button" data-l="antes" aria-pressed="false">Antes</button>
+      <button type="button" data-l="depois" aria-pressed="true">Depois</button>
+     </div>
+     <span class="ab-tempo tc" id="ab-tempo" aria-hidden="true">0:00 / 0:13</span>
+    </div>
+    <div class="onda" id="onda" aria-hidden="true"></div>
+    <p class="ab-dica">O desenho das barras vem do próprio arquivo de áudio: quanto mais alta a barra, mais alto o som naquele instante. Áudio: trecho de <a href="https://www.youtube.com/watch?v=FluX6L4axF4" rel="noopener">Qual é a Chave? com Cézar Haik</a>, licença CC BY.</p>
+   </div>
+   <div class="ab-leitura" aria-live="polite">
+    <span class="rot">Volume medido, <span id="ab-rot">depois do ajuste</span></span>
+    <span class="ab-num"><span id="ab-num">−14,0</span><small>LUFS</small></span>
+    <span class="ab-estado" id="ab-estado">No padrão das redes</span>
+    <p class="ab-frase" id="ab-frase">É o volume que YouTube, Instagram e TikTok usam para tocar os vídeos. Ninguém precisa mexer no botão do celular.</p>
+   </div>
+  </div>
+
+  <div class="medidas">
+   <h3>As três amostras desta página, medidas antes de sair</h3>
+   <table class="conf">
+    <caption>Medição feita em 07/12/2026, nos próprios arquivos. O volume é medido em LUFS, a unidade que as plataformas usam; o padrão delas é −14.</caption>
+    <thead><tr><th scope="col">Amostra</th><th scope="col">Duração</th><th scope="col">Formato</th><th scope="col">Volume do som</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">Imobiliário<small>Qual é a Chave?</small></th><td class="n" data-r="Duração">13 s</td><td data-r="Formato">Em pé, HD</td><td data-r="Volume do som"><div class="vol"><span class="med" style="--p:50%" role="img" aria-label="Medido em −14,0, dentro da faixa padrão"><i></i></span><span class="selo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>−14,0, no padrão</span></div></td></tr>
+     <tr><th scope="row">Nutrição<small>Turbo Cast</small></th><td class="n" data-r="Duração">30 s</td><td data-r="Formato">Em pé, HD</td><td data-r="Volume do som"><div class="vol"><span class="med" style="--p:50%" role="img" aria-label="Medido em −14,0, dentro da faixa padrão"><i></i></span><span class="selo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>−14,0, no padrão</span></div></td></tr>
+     <tr><th scope="row">Finanças<small>Genial Investimentos</small></th><td class="n" data-r="Duração">27 s</td><td data-r="Formato">Em pé, HD</td><td data-r="Volume do som"><div class="vol"><span class="med" style="--p:49.5%" role="img" aria-label="Medido em −14,1, dentro da faixa padrão"><i></i></span><span class="selo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>−14,1, no padrão</span></div></td></tr>
+    </tbody>
+   </table>
+  </div>
+ </div>
+</section>
+
+<section class="sec branca" id="anuncios" aria-labelledby="h-anu">
+ <div class="cx">
+  <div class="cab"><p class="olho">Anúncios e vídeos de produto</p><h2 id="h-anu">Seu produto em uso, em um vídeo curto e em pé</h2>
+   <p>Você manda vídeos ou fotos do produto, feitos no celular. Eu monto o vídeo com texto grande, que se entende sem som. No anúncio vão três começos diferentes, para você testar qual segura mais gente. Vídeo de produto a partir de R$ 150 e anúncio com as três versões por R$ 300.</p></div>
+  <div class="ads">
+   <figure>
+    <div class="fone"><span class="tema">Produto</span><span class="dur tc">0:16</span><video controls preload="none" playsinline poster="media/produto_video_poster.jpg" aria-label="Demonstração: Vídeo de produto sem narração, para a página de venda. 16 segundos"><source src="media/produto_video.mp4" type="video/mp4"></video></div>
+    <figcaption>Vídeo de produto sem narração, para a página de venda.</figcaption>
+   </figure>
+   <figure>
+    <div class="fone"><span class="tema">Abertura A</span><span class="dur tc">0:15</span><video controls preload="none" playsinline poster="media/anuncio_a_poster.jpg" aria-label="Demonstração: Anúncio que começa pelo incômodo. 15 segundos"><source src="media/anuncio_a.mp4" type="video/mp4"></video></div>
+    <figcaption>Anúncio que começa pelo incômodo.</figcaption>
+   </figure>
+   <figure>
+    <div class="fone"><span class="tema">Abertura B</span><span class="dur tc">0:17</span><video controls preload="none" playsinline poster="media/anuncio_b_poster.jpg" aria-label="Demonstração: Mesmo anúncio, começando pela curiosidade. 17 segundos"><source src="media/anuncio_b.mp4" type="video/mp4"></video></div>
+    <figcaption>Mesmo anúncio, começando pela curiosidade.</figcaption>
+   </figure>
+   <figure>
+    <div class="fone"><span class="tema">Abertura C</span><span class="dur tc">0:17</span><video controls preload="none" playsinline poster="media/anuncio_c_poster.jpg" aria-label="Demonstração: Mesmo anúncio, começando pelo resultado. 17 segundos"><source src="media/anuncio_c.mp4" type="video/mp4"></video></div>
+    <figcaption>Mesmo anúncio, começando pelo resultado.</figcaption>
+   </figure>
+  </div>
+  <p class="ads-nota">Demonstrações minhas com um produto sem marca, não são trabalhos para clientes. Imagens de banco do Pixabay e música "Lucky Acoustic", de Jesse Keller, licença CC BY. Narração por voz de computador; se preferir, você grava a sua.</p>
+ </div>
+</section>
+
+<section class="sec" id="cadastro" aria-labelledby="h-cad">
+ <div class="cx">
+  <div class="cab"><p class="olho">Cadastro para marketplace</p><h2 id="h-cad">Textos e fotos prontos para Mercado Livre, Shopee e Amazon</h2>
+   <p>Você manda uma planilha e as fotos. Recebe título, descrição e foto quadrada com fundo branco de cada produto, mais a lista do que precisa refazer. A foto precisa ter fundo liso; vidro e superfície espelhada não saem bem. Você revisa e publica. A partir de R$ 150 por 10 produtos.</p></div>
+  <figure><img src="media/kit_antes_depois.jpg" width="1240" height="680" loading="lazy" style="max-width:100%;height:auto" alt="Foto de um estojo de couro antes, em fundo cinza, e depois, em fundo branco">
+   <figcaption>Demonstração com foto de banco de imagens e marca inventada. Não é trabalho para cliente.</figcaption></figure>
+ </div>
+</section>
+
+<section class="sec branca" id="como" aria-labelledby="h-como">
+ <div class="cx">
+  <div class="cab">
+   <p class="olho">Como funciona</p>
+   <h2 id="h-como">Começa pequeno, em três passos</h2>
+   <p>Você vê uma entrega pronta antes de decidir o resto.</p>
+  </div>
+  <ol class="passos">
+   <li><span class="num" aria-hidden="true"></span><h3>Você me manda a gravação</h3><p>Pode ser um link do Google Drive ou do YouTube. Me conta também se tem abertura, encerramento e mais de uma câmera.</p><span class="prazo tc">HOJE</span></li>
+   <li><span class="num" aria-hidden="true"></span><h3>Eu entrego a primeira parte</h3><p>O primeiro episódio em até 3 dias úteis, ou os primeiros cortes em 48 horas. Você recebe por link, pronto para assistir.</p><span class="prazo tc">48 H A 3 DIAS ÚTEIS</span></li>
+   <li><span class="num" aria-hidden="true"></span><h3>Você aprova ou pede ajuste</h3><p>Tem uma rodada de ajustes incluída. Aprovou, sigo com os próximos no mesmo padrão e no mesmo prazo.</p><span class="prazo tc">1 AJUSTE INCLUÍDO</span></li>
+  </ol>
+ </div>
+</section>
+
+<section class="sec" id="perguntas" aria-labelledby="h-perg">
+ <div class="cx duas">
+  <div class="cab"><p class="olho">Perguntas</p><h2 id="h-perg">O que costumam me perguntar antes de fechar</h2></div>
+  <div class="perg">
+   <details open><summary>Você promete visualizações ou seguidores?</summary><p>Não. Eu entrego o vídeo bem editado e no prazo. O alcance depende do seu conteúdo, da sua constância e de cada rede, e ninguém consegue prometer isso com honestidade.</p></details>
+   <details><summary>Como funciona o pagamento?</summary><p>Se você me encontrou em uma plataforma como 99Freelas, Workana ou Fiverr, tudo é combinado e pago por lá, com a proteção da própria plataforma. Fora delas, combinamos por escrito antes de começar: metade na entrada e metade quando você aprovar a entrega.</p></details>
+   <details><summary>E se eu não gostar do resultado?</summary><p>Você me diz o que mudar e eu ajusto, já está incluído. Se mesmo assim o primeiro episódio ou o corte de teste não servir, paramos ali e você não fica preso a pacote nenhum.</p></details>
+   <details><summary>Eu gravo com uma câmera só. Dá para editar?</summary><p>Dá. A edição fica limpa do mesmo jeito. A troca de câmeras só existe quando você grava com mais de uma e me manda os arquivos de cada uma. Nesse caso o episódio custa R$ 750.</p></details>
+   <details><summary>Você também posta e faz as capas?</summary><p>Hoje não. Eu entrego os vídeos prontos e você publica nas suas contas. Título, descrição e capa do YouTube também ficam com você.</p></details>
+   <details><summary>O que acontece com os meus arquivos?</summary><p>Uso só para fazer o seu trabalho. Não publico nada seu e só mostro um vídeo seu como exemplo se você autorizar por escrito.</p></details>
+  </div>
+ </div>
+</section>
+</div>
+
+<section class="fecho" id="contato" aria-labelledby="h-fecho">
+ <div class="cx">
+  <p class="olho">Pedir um teste</p>
+  <h2 id="h-fecho">Me manda um episódio e eu começo pelo teste</h2>
+  <p class="lead">Um episódio ou um corte primeiro. Você assiste, aprova ou pede ajuste, e só então decide se continua.</p>
+  <div class="caminhos">
+   <div class="caminho">
+    <h3>Recebeu uma proposta minha?</h3>
+    <p>Responda por lá mesmo, na plataforma em que a proposta chegou. O combinado, o prazo e o pagamento ficam registrados nela.</p>
+    <ul class="onde tc" aria-label="Plataformas"><li>99Freelas</li><li>Workana</li><li>Fiverr</li></ul>
+   </div>
+   <div class="caminho">
+    <h3>Chegou aqui por outro caminho?</h3>
+    <p>Me chama no Instagram ou no LinkedIn com o link de um episódio. Eu respondo dizendo o que dá para fazer, o prazo e o valor.</p>
+    <div class="acoes">
+     <a class="bt bt-ouro" href="https://www.instagram.com/iagoseth/" rel="noopener">Instagram @iagoseth</a>
+     <a class="bt bt-linha" href="https://www.linkedin.com/in/iagoseth" rel="noopener">LinkedIn</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="rodape">
+ <div class="cx">
+  <span>Iago Seth, edição de podcast e cortes. Nenhum resultado de audiência ou de renda é prometido.</span>
+  <span><a href="creditos.html">Créditos e licenças das amostras</a></span>
+ </div>
+</footer>
+
+<div class="barra" id="barra">
+ <span><b>A partir de R$ 60 por corte</b>R$ 350 por episódio editado</span>
+ <a class="bt bt-ouro" href="#contato">Pedir um teste</a>
+</div>
+
+<script>
+(function(){
+var d=document,$=function(s,r){return (r||d).querySelector(s)},$$=function(s,r){return [].slice.call((r||d).querySelectorAll(s))};
+d.documentElement.classList.add('js');
+var calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+// uma midia por vez
+d.addEventListener('play',function(e){$$('video,audio').forEach(function(m){if(m!==e.target)m.pause()})},true);
+
+// videos: botao proprio sobre a capa; os controles do navegador aparecem ao tocar
+$$('.fone').forEach(function(f){
+ var v=$('video',f),b=d.createElement('button');
+ v.controls=false;b.type='button';b.className='tocar';
+ b.setAttribute('aria-label','Tocar a amostra '+$('.tema',f).textContent);
+ b.innerHTML='<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></i>';
+ b.addEventListener('click',function(){f.classList.add('tocando');v.controls=true;v.play();v.focus()});
+ f.appendChild(b);
+});
+
+// linha do tempo: como chega / como eu devolvo
+var tl=$('#tl'),tb=$$('.troca button',tl);
+function modo(m){tl.dataset.modo=m;tb.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.m===m)})}
+tb.forEach(function(b){b.addEventListener('click',function(){mexeu=1;modo(b.dataset.m)})});
+var mexeu=0;
+if(!calmo)modo('bruta');
+
+// antes e depois do som (picos medidos nos proprios arquivos, 120 pontos em 13,31 s)
+var P={antes:[10,9,9,10,12,3,9,5,1,1,1,2,6,9,10,6,10,6,10,8,3,9,5,6,7,8,11,12,7,10,3,20,11,2,1,7,6,0,8,7,5,5,6,1,13,13,14,12,13,7,15,14,1,13,17,9,3,7,4,4,2,1,0,10,17,16,15,9,13,4,10,1,11,10,11,8,8,7,7,5,8,6,2,9,6,0,0,1,1,1,5,7,8,6,3,7,7,7,2,8,8,6,9,12,7,1,1,11,33,22,20,12,8,13,11,7,0,0,0,0],
+depois:[46,43,44,47,58,13,44,23,4,5,4,12,29,36,32,31,47,27,47,39,15,40,24,25,32,35,47,48,26,40,14,88,48,10,6,34,25,1,38,34,21,24,27,4,56,57,62,54,57,30,63,60,4,55,73,37,13,32,19,18,6,4,2,43,71,70,65,39,54,19,42,3,47,45,48,36,33,33,31,21,34,26,7,41,25,1,1,5,5,3,24,30,36,28,12,33,32,32,10,38,38,26,41,56,30,6,4,52,100,61,82,46,36,46,49,34,1,1,2,2]};
+var T={antes:{rot:'antes do ajuste',num:'−26,4',est:'Baixo demais',fr:'Quem assiste precisa aumentar o volume do celular para entender, e leva um susto no vídeo seguinte.'},
+depois:{rot:'depois do ajuste',num:'−14,0',est:'No padrão das redes',fr:'É o volume que YouTube, Instagram e TikTok usam para tocar os vídeos. Ninguém precisa mexer no botão do celular.'}};
+var ab=$('#ab'),onda=$('#onda'),play=$('#ab-play'),tempo=$('#ab-tempo'),DUR=13.31,
+ au={antes:$$('audio',ab)[0],depois:$$('audio',ab)[1]},lado='depois',
+ passo=innerWidth<641?2:1,barras=[],n=120/passo,i;
+function alt(l,k){var s=0,j;for(j=0;j<passo;j++)s+=P[l][k*passo+j];return Math.max(2,s/passo)}
+for(i=0;i<n;i++){var b=d.createElement('i');b.style.setProperty('--h',alt(lado,i));onda.appendChild(b);barras.push(b)}
+function mmss(t){t=Math.floor(t);return '0:'+(t<10?'0':'')+t}
+function pinta(){var t=au[lado].currentTime||0,k=Math.round(t/DUR*n);
+ barras.forEach(function(b,j){b.classList.toggle('ja',j<k)});tempo.textContent=mmss(t)+' / 0:13'}
+function laco(){pinta();if(!au[lado].paused)requestAnimationFrame(laco)}
+function estado(){var t=!au[lado].paused;play.classList.toggle('tocando',t);play.setAttribute('aria-label',t?'Pausar o trecho':'Tocar o trecho')}
+function escolhe(l){
+ if(l===lado)return;var de=au[lado],para=au[l],toc=!de.paused,t=de.currentTime;
+ de.pause();lado=l;ab.dataset.lado=l;
+ try{para.currentTime=t}catch(e){}
+ if(toc)para.play();
+ $$('.troca button',ab).forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l)});
+ barras.forEach(function(b,j){b.style.setProperty('--h',alt(l,j))});
+ $('#ab-rot').textContent=T[l].rot;$('#ab-num').textContent=T[l].num;$('#ab-estado').textContent=T[l].est;$('#ab-frase').textContent=T[l].fr;
+ pinta();estado();
+}
+$$('.troca button',ab).forEach(function(b){b.addEventListener('click',function(){escolhe(b.dataset.l)})});
+play.addEventListener('click',function(){var a=au[lado];if(a.paused)a.play();else a.pause()});
+onda.addEventListener('click',function(e){var r=onda.getBoundingClientRect(),a=au[lado],t=Math.max(0,Math.min(.98,(e.clientX-r.left)/r.width))*DUR;
+ function vai(){a.currentTime=t;pinta()}
+ if(a.readyState>0){vai();if(a.paused)a.play()}else{a.addEventListener('loadedmetadata',vai,{once:true});a.play()}});
+['antes','depois'].forEach(function(l){var a=au[l];
+ a.addEventListener('play',function(){estado();laco()});
+ a.addEventListener('pause',function(){estado();pinta()});
+ a.addEventListener('ended',function(){a.currentTime=0;estado();pinta()});
+});
+
+// topo com linha ao rolar e barra de acao no celular
+var topo=$('#topo'),barra=$('#barra'),hero=$('#hero'),contato=$('#contato'),viu=calmo,fila=0;
+function rola(){fila=0;var H=innerHeight,fora=hero.getBoundingClientRect().bottom<70,c=contato.getBoundingClientRect();
+ topo.classList.toggle('rolou',scrollY>8);
+ barra.classList.toggle('visivel',fora&&!(c.top<H-80&&c.bottom>0));
+ if(!viu){var r=tl.getBoundingClientRect();if(r.top<H*.55&&r.bottom>0){viu=1;setTimeout(function(){if(!mexeu)modo('editada')},700)}}}
+addEventListener('scroll',function(){if(!fila)fila=requestAnimationFrame(rola)},{passive:true});
+addEventListener('resize',rola);rola();
+})();
+</script>
+</body>
+</html>
